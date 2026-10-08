@@ -1,0 +1,96 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "ReliefConnect",
+  "@appTitle": {"description": "Application title shown on the splash screen and app switcher"},
+
+  "commonRetry": "Retry",
+  "commonCancel": "Cancel",
+  "commonSubmit": "Submit",
+  "commonSave": "Save",
+  "commonLoading": "Loading...",
+  "commonOffline": "You're offline. Changes will sync automatically once you're back online.",
+  "commonSyncPending": "{count, plural, =1{1 item waiting to sync} other{{count} items waiting to sync}}",
+  "@commonSyncPending": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+
+  "authLoginTitle": "Log in",
+  "authRegisterTitle": "Create account",
+  "authForgotPassword": "Forgot password?",
+  "authPhoneLabel": "Phone number",
+  "authPasswordLabel": "Password",
+
+  "affectedHomeTitle": "Home",
+  "affectedRequestHelp": "Request help",
+  "affectedRequestHistory": "My requests",
+  "affectedRequestStatusPending": "Pending review",
+  "affectedRequestStatusVerified": "Verified",
+  "affectedRequestStatusAssigned": "Volunteer assigned",
+  "affectedRequestStatusResolved": "Resolved",
+  "affectedRequestStatusRejected": "Rejected",
+
+  "volunteerHomeTitle": "Volunteer dashboard",
+  "volunteerNearbyRequests": "Nearby requests",
+  "volunteerMyTasks": "My tasks",
+  "volunteerTaskDetails": "Task details",
+
+  "ngoHomeTitle": "NGO coordination",
+  "ngoRequestsTab": "Requests",
+  "ngoResourcesTab": "Resources",
+  "ngoAllocationsTab": "Allocations",
+  "ngoAllocateResource": "Allocate resources to request #{requestId}",
+  "@ngoAllocateResource": {
+    "placeholders": {
+      "requestId": {"type": "String"}
+    }
+  },
+  "ngoConfirmAllocation": "Confirm allocation",
+  "ngoNoResourceMatch": "No requests match this filter yet.",
+
+  "adminHomeTitle": "Admin dashboard",
+  "adminPendingRequests": "Pending requests",
+  "adminDuplicateReview": "Duplicate review",
+  "adminPriorityQueue": "Priority queue",
+  "adminUserManagement": "User management",
+  "adminCreateAlert": "Create alert",
+  "adminApprove": "Approve",
+  "adminReject": "Reject",
+  "adminRejectReasonHint": "e.g. duplicate, insufficient detail, spam",
+  "adminDuplicateSimilarity": "{percent}% likely the same incident",
+  "@adminDuplicateSimilarity": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "adminMergeAction": "Keep selected, merge rest",
+  "adminOverridePriority": "Override",
+  "adminSetPriorityTo": "Set priority to {priority}",
+  "@adminSetPriorityTo": {
+    "placeholders": {
+      "priority": {"type": "String"}
+    }
+  },
+
+  "alertTitleLabel": "Title",
+  "alertMessageLabel": "Message",
+  "alertSeverityLabel": "Severity",
+  "alertSeverityInfo": "Info",
+  "alertSeverityWarning": "Warning",
+  "alertSeverityCritical": "Critical",
+  "alertSendAction": "Send alert",
+  "alertSentConfirmation": "Alert sent.",
+
+  "priorityLow": "Low",
+  "priorityMedium": "Medium",
+  "priorityHigh": "High",
+  "priorityCritical": "Critical",
+
+  "mapShelters": "Shelters",
+  "mapHospitals": "Hospitals",
+  "mapReliefCentres": "Relief centres",
+  "mapBlockedRoads": "Blocked roads",
+  "mapAffectedZones": "Affected zones"
+}

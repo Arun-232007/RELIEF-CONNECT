@@ -1,0 +1,95 @@
+{
+  "@@locale": "ta",
+
+  "appTitle": "ரிலீஃப்கனெக்ட்",
+
+  "commonRetry": "மீண்டும் முயற்சிக்கவும்",
+  "commonCancel": "ரத்து செய்",
+  "commonSubmit": "சமர்ப்பிக்கவும்",
+  "commonSave": "சேமிக்கவும்",
+  "commonLoading": "ஏற்றுகிறது...",
+  "commonOffline": "நீங்கள் ஆஃப்லைனில் உள்ளீர்கள். மீண்டும் இணைப்பு கிடைத்தவுடன் மாற்றங்கள் தானாகவே ஒத்திசைக்கப்படும்.",
+  "commonSyncPending": "{count, plural, =1{1 உருப்படி ஒத்திசைவுக்காக காத்திருக்கிறது} other{{count} உருப்படிகள் ஒத்திசைவுக்காக காத்திருக்கின்றன}}",
+  "@commonSyncPending": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+
+  "authLoginTitle": "உள்நுழைக",
+  "authRegisterTitle": "கணக்கு உருவாக்கவும்",
+  "authForgotPassword": "கடவுச்சொல் மறந்துவிட்டதா?",
+  "authPhoneLabel": "தொலைபேசி எண்",
+  "authPasswordLabel": "கடவுச்சொல்",
+
+  "affectedHomeTitle": "முகப்பு",
+  "affectedRequestHelp": "உதவி கோரவும்",
+  "affectedRequestHistory": "எனது கோரிக்கைகள்",
+  "affectedRequestStatusPending": "மதிப்பாய்வுக்காக நிலுவையில்",
+  "affectedRequestStatusVerified": "சரிபார்க்கப்பட்டது",
+  "affectedRequestStatusAssigned": "தன்னார்வலர் நியமிக்கப்பட்டார்",
+  "affectedRequestStatusResolved": "தீர்க்கப்பட்டது",
+  "affectedRequestStatusRejected": "நிராகரிக்கப்பட்டது",
+
+  "volunteerHomeTitle": "தன்னார்வலர் டாஷ்போர்டு",
+  "volunteerNearbyRequests": "அருகிலுள்ள கோரிக்கைகள்",
+  "volunteerMyTasks": "எனது பணிகள்",
+  "volunteerTaskDetails": "பணி விவரங்கள்",
+
+  "ngoHomeTitle": "தன்னார்வ தொண்டு நிறுவன ஒருங்கிணைப்பு",
+  "ngoRequestsTab": "கோரிக்கைகள்",
+  "ngoResourcesTab": "வளங்கள்",
+  "ngoAllocationsTab": "ஒதுக்கீடுகள்",
+  "ngoAllocateResource": "கோரிக்கை #{requestId} க்கு வளங்களை ஒதுக்கவும்",
+  "@ngoAllocateResource": {
+    "placeholders": {
+      "requestId": {"type": "String"}
+    }
+  },
+  "ngoConfirmAllocation": "ஒதுக்கீட்டை உறுதிப்படுத்தவும்",
+  "ngoNoResourceMatch": "இந்த வடிகட்டலுக்கு பொருந்தும் கோரிக்கைகள் இதுவரை இல்லை.",
+
+  "adminHomeTitle": "நிர்வாக டாஷ்போர்டு",
+  "adminPendingRequests": "நிலுவையிலுள்ள கோரிக்கைகள்",
+  "adminDuplicateReview": "நகல் மதிப்பாய்வு",
+  "adminPriorityQueue": "முன்னுரிமை வரிசை",
+  "adminUserManagement": "பயனர் மேலாண்மை",
+  "adminCreateAlert": "எச்சரிக்கை உருவாக்கவும்",
+  "adminApprove": "அங்கீகரிக்கவும்",
+  "adminReject": "நிராகரிக்கவும்",
+  "adminRejectReasonHint": "எ.கா. நகல், போதிய விவரம் இல்லை, ஸ்பேம்",
+  "adminDuplicateSimilarity": "இது ஒரே சம்பவமாக இருக்க {percent}% வாய்ப்புள்ளது",
+  "@adminDuplicateSimilarity": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "adminMergeAction": "தேர்ந்தெடுத்ததை வைத்திருந்து, மற்றவற்றை இணைக்கவும்",
+  "adminOverridePriority": "மேலெழுதவும்",
+  "adminSetPriorityTo": "முன்னுரிமையை {priority} ஆக அமைக்கவும்",
+  "@adminSetPriorityTo": {
+    "placeholders": {
+      "priority": {"type": "String"}
+    }
+  },
+
+  "alertTitleLabel": "தலைப்பு",
+  "alertMessageLabel": "செய்தி",
+  "alertSeverityLabel": "தீவிரத்தன்மை",
+  "alertSeverityInfo": "தகவல்",
+  "alertSeverityWarning": "எச்சரிக்கை",
+  "alertSeverityCritical": "மிக முக்கியமானது",
+  "alertSendAction": "எச்சரிக்கையை அனுப்பவும்",
+  "alertSentConfirmation": "எச்சரிக்கை அனுப்பப்பட்டது.",
+
+  "priorityLow": "குறைவு",
+  "priorityMedium": "நடுத்தரம்",
+  "priorityHigh": "அதிகம்",
+  "priorityCritical": "மிக அவசரம்",
+
+  "mapShelters": "தங்குமிடங்கள்",
+  "mapHospitals": "மருத்துவமனைகள்",
+  "mapReliefCentres": "நிவாரண மையங்கள்",
+  "mapBlockedRoads": "தடுக்கப்பட்ட சாலைகள்",
+  "mapAffectedZones": "பாதிக்கப்பட்ட பகுதிகள்"
+}
